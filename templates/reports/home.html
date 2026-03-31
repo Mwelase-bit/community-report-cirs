@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIRS - Community Issue Reporting System</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f5f5f5; color: #333; }
+        .navbar { background: #1B2A4A; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+        .navbar h1 { color: white; font-size: 20px; }
+        .navbar a { color: #ccc; text-decoration: none; margin-left: 20px; font-size: 14px; }
+        .navbar a:hover { color: white; }
+        .hero { background: #1E5799; color: white; padding: 50px 30px; text-align: center; }
+        .hero h2 { font-size: 32px; margin-bottom: 10px; }
+        .hero p { font-size: 16px; margin-bottom: 30px; color: #cce; }
+        .btn { display: inline-block; padding: 14px 30px; background: white; color: #1B2A4A; border-radius: 5px; text-decoration: none; font-weight: bold; margin: 5px; }
+        .btn:hover { background: #f0f0f0; }
+        .btn-outline { background: transparent; color: white; border: 2px solid white; }
+        .btn-outline:hover { background: white; color: #1B2A4A; }
+        .stats { display: flex; justify-content: center; gap: 40px; padding: 40px 30px; background: white; flex-wrap: wrap; }
+        .stat-box { text-align: center; }
+        .stat-box h3 { font-size: 36px; color: #1E5799; }
+        .stat-box p { color: #666; font-size: 14px; }
+        .issues-section { padding: 40px 30px; max-width: 900px; margin: 0 auto; }
+        .issues-section h3 { font-size: 22px; margin-bottom: 20px; color: #1B2A4A; }
+        .issue-card { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center; }
+        .issue-card h4 { font-size: 16px; margin-bottom: 5px; }
+        .issue-card p { font-size: 13px; color: #666; }
+        .badge { padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+        .badge-submitted { background: #fff3cd; color: #856404; }
+        .badge-progress { background: #cce5ff; color: #004085; }
+        .badge-resolved { background: #d4edda; color: #155724; }
+        .report-btn { display: block; text-align: center; background: #1E5799; color: white; padding: 16px; border-radius: 8px; text-decoration: none; font-size: 18px; font-weight: bold; margin: 30px auto; max-width: 400px; }
+        .report-btn:hover { background: #1B2A4A; }
+        footer { background: #1B2A4A; color: #aaa; text-align: center; padding: 20px; font-size: 13px; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <h1>CIRS — Community Issue Reporting</h1>
+    <div>
+        <a href="/reports/">Home</a>
+        <a href="/reports/report/">Report Issue</a>
+        <a href="/users/login/">Login</a>
+        <a href="/users/register/">Register</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h2>Report. Track. Resolve.</h2>
+    <p>Log service delivery issues in your community and track them to resolution.</p>
+    <a href="/reports/report/" class="btn">Report an Issue</a>
+    <a href="/users/register/" class="btn btn-outline">Create Account</a>
+</div>
+
+<div class="stats">
+    <div class="stat-box">
+        <h3>247</h3>
+        <p>Issues Reported</p>
+    </div>
+    <div class="stat-box">
+        <h3>183</h3>
+        <p>Issues Resolved</p>
+    </div>
+    <div class="stat-box">
+        <h3>12</h3>
+        <p>In Progress</p>
+    </div>
+    <div class="stat-box">
+        <h3>52</h3>
+        <p>Awaiting Response</p>
+    </div>
+</div>
+
+<div class="issues-section">
+    <h3>Recent Community Reports</h3>
+
+    <div class="issue-card">
+        <div>
+            <h4>Pothole — Galeshewe Main Road</h4>
+            <p>Reported: 25 March 2026 &nbsp;|&nbsp; Ref: CIRS-0041</p>
+        </div>
+        <span class="badge badge-progress">In Progress</span>
+    </div>
+
+    <div class="issue-card">
+        <div>
+            <h4>Water Leak — Roodepan Street 4</h4>
+            <p>Reported: 24 March 2026 &nbsp;|&nbsp; Ref: CIRS-0040</p>
+        </div>
+        <span class="badge badge-submitted">Submitted</span>
+    </div>
+
+    <div class="issue-card">
+        <div>
+            <h4>Broken Streetlight — Nobel Street</h4>
+            <p>Reported: 20 March 2026 &nbsp;|&nbsp; Ref: CIRS-0039</p>
+        </div>
+        <span class="badge badge-resolved">Resolved</span>
+    </div>
+
+    <div class="issue-card">
+        <div>
+            <h4>Missed Waste Collection — Zone 6</h4>
+            <p>Reported: 18 March 2026 &nbsp;|&nbsp; Ref: CIRS-0038</p>
+        </div>
+        <span class="badge badge-resolved">Resolved</span>
+    </div>
+
+    <a href="/reports/report/" class="report-btn">+ Report a New Issue</a>
+</div>
+
+<footer>
+    <p>Community Issue Reporting System (CIRS) &nbsp;|&nbsp; Sol Plaatje University &nbsp;|&nbsp; NHCI63110</p>
+</footer>
+
+</body>
+</html>
